@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Meu Carrrinho | Restaurante Origens </title>
+    <meta name="description" content="Meu Carrinho | Restaurante Origens">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="container justify-content-between d-flex align-items-center">
+
+        <div class="logo d-flex align-items-center">
+
+            <img src="assets/logo.svg" alt="Logo do Restaurante Origens" width="60">
+
+            <spam class="site-name">Restaurante Origens</spam>
+
+        </div>
+
+        <div class="menu">
+
+            <nav>
+
+                <ul>
+
+                    <li class=><a href="index.html">Início</a></li>
+                    <li class=><a href="tabela.html">Tabela de Preços</a></li>
+                    <!-- ADICIONADO: ícone/carrinho entre tabela e cadastro -->
+                    <li>
+                        <a href="carrinho.html" id="cart-icon" title="Ver carrinho">
+                            🛒 Carrinho
+                        </a>
+                    </li>
+                    <li class=><a href="cadastro.html">Cadastro</a></li>
+
+                </ul>
+
+
+            </nav>
+
+        </div>
+
+
+
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section class="carrinho" aria-labelledby="carrinho">
+
+
+            <h1>Meu Carrinho</h1>
+
+            <p>Finalize seu carrinho e saboreie esses pratos que se tornarão inesquecíveis pra você e já já você vai
+                querer pedir mais. Iremos adorar ter você como nosso cliente e após 10 compras em dias diferentes poder
+                te presenter com seu prato saboroso preferido!</p>
+
+        </section>
+
+        <section class="itens-carrinho" aria-labelledby="lista-carrinho">
+
+            <h2 id="lista-carrinho">Itens Adicionados</h2>
+
+            <table class="tabela-carrinho">
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Quantidade</th>
+                        <th>Preço</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody id="lista-itens">
+
+                    <!-- Por enquanto vazio; o JS vai preencher aqui -->
+                    <!-- Exemplo estático opcional (apenas visual, pode remover se quiser)
+        <tr>
+    <td>Exemplo de Produto</td>
+    <td>1</td>
+    <td>R$ 0,00</td>
+    <td>
+    <button class="btn-editar" type="button">Editar</button>
+    <button class="btn-remover" type="button">Remover</button>
+    </td>
+</tr>
+-->
+                </tbody>
+
+            </table>
+
+            <div class="acoes-carrinho">
+                <!-- Estes botões existirão visualmente agora; a lógica vem depois -->
+                <a href="index.html" class="btn-adicionar" title="Voltar ao cardápio e adicionar novos produtos">
+                    ➕ Adicionar Item
+                </a>
+                <button id="btn-listar" class="btn-listar" type="button">Listar Itens</button>
+                <button id="btn-finalizar" class="btn-finalizar" type="button">Finalizar Pedido</button>
+
+                <p style="margin-left:auto"><strong>Total:</strong> <span id="total-carrinho">R$ 0,00</span></p>
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <script defer src="cart.js"></script>
+    
+</body>
+
+</html>

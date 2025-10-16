@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Origens</title>
+    <meta name="description" content="Restaurante Origens | Comida saudável e saborosa">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="container justify-content-between d-flex align-items-center">
+
+        <div class="logo d-flex align-items-center">
+
+            <img src="assets/logo.svg" alt="Logo do Restaurante Origens">
+
+            <spam class="site-name">Restaurante Origens</spam>
+
+        </div>
+
+        <div class="menu">
+
+            <nav>
+
+                <ul>
+
+                    <li class=><a href="index.html">Início</a></li>
+                    <li class=><a href="tabela.html">Tabela de Preços</a></li>
+                    <!-- ADICIONADO: ícone/carrinho entre tabela e cadastro -->
+                    <li>
+                        <a href="carrinho.html" id="cart-icon" title="Ver carrinho">
+                            🛒 Carrinho
+                        </a>
+                    </li>
+                    <li class=><a href="cadastro.html">Cadastro</a></li>
+
+                </ul>
+
+
+            </nav>
+
+        </div>
+
+
+    </header>
+
+
+    <hr>
+
+    <!-- Conteudo Principal -->
+
+    <main class="container-fluid">
+
+        <section class="container-bemvindo" aria-labelledby="bemvindo">
+
+            <div class="container-bemvindo">
+
+                <h1 id="bemvindo">Bem-Vindo ao Restaurante Origens</h1>
+
+                <p>Descubra o sabor autêntico da comida saudável e saborosa em cada prato que servimos. Nosso cardápio é
+                    cuidadosamente elaborado com ingredientes frescos e naturais, garantindo uma experiência culinária
+                    única e nutritiva.</p>
+
+            </div>
+        </section>
+
+        <section class="container-produtos" aria-labelledby="produtos">
+
+            <h2 id="produtos">Confira Nossos Sabores</h2>
+
+            <div class="produtoprimeiro">
+
+                <h3>Crepioca Carne de Sol com Catupiry</h3>
+
+                <img src='assets/receita-tapioca-carne-de-sol.webp' width="200"
+                    alt="Crepioca Carne de Sol com Catupiry">
+
+                <p>Crepe feito apenas com 2 ingredientes, ovos e tapioca da mais saudável e recheio super saboroso, com
+                    carne de sol de verdade.</p>
+
+                <!-- ADICIONADO: botão do produto 1 -->
+
+                <button class="btn-add" data-item="crepioca-carne-de-sol-catupiry">Adicionar ao carrinho</button>
+
+
+            </div>
+
+            <div class="produtosegundo">
+
+                <h3>Pizza Artesanal</h3>
+
+                <img src="assets/images.jpg" width="200" alt="Pizza Artesanal">
+
+                <p>Massa caseira de fermentação natural, tomates e manjericão fresquinho, além de um delicioso molho da
+                    casa.</p>
+
+                <!-- ADICIONADO: botão do produto 2 -->
+
+                <button class="btn-add" data-item="pizza-artesanal">Adicionar ao carrinho</button>
+
+            </div>
+
+            <div class="produtoterceiro">
+
+                <h3>Suco Natural</h3>
+
+                <img src="assets/Laranja.webp" width="200" alt="Suco Natural de Laranja">
+
+                <p>Suco de laranja sem adição adição de açucares e água, de laranjas orgânicas fresquinhas.</p>
+
+                <!-- ADICIONADO: botão do produto 3 -->
+
+                <button class="btn-add" data-item="suco-natural-laranja">Adicionar ao carrinho</button>
+
+                <br><br>
+
+                <a href="tabela.html" class="link-botao" role="button">
+                    Veja Nossa Tabela de Preços</a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+        <script defer src="cart.js"></script>
+</body>
+
+</html>
+
